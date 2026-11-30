@@ -4,6 +4,5 @@ class Solution:
         for i in nums:
             if i in n:
                 return True
-            else :
-                n.add(i)
+            n.add(i)
         return False

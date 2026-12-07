@@ -1,11 +1,13 @@
 class Solution:
     def containsNearbyDuplicate(self, nums: list[int], k: int) -> bool:
-        pos = {}
+        slide = set()
+        j = 0
         for i in range(len(nums)):
-            if nums[i] in pos:
-                if abs(pos[nums[i]] - i) <= k:
-                    return True
-                pos[nums[i]] = i
+            if nums[i] in slide:
+                return True 
             else :
-                pos[nums[i]] = i
+                slide.add(nums[i])
+            if i - j == k :
+                slide.remove(nums[j])
+                j += 1
         return False

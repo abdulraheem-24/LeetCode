@@ -1,10 +1,8 @@
 class Solution:
     def checkIfPangram(self, sentence: str) -> bool:
-        alph = [0] * 26
-        for i in sentence:
-            alph[ord(i) - ord("a")] += 1
-        
-        for a in alph:
-            if a == 0:
-                return False
-        return True
+        mask = 0
+        for s in sentence:
+            p = ord(s) - ord("a")
+            bit = 1 << p
+            mask = bit | mask
+        return mask == (1 << 26) - 1

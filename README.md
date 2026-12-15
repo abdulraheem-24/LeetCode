@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/abdulraheem-24/LeetCode/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/abdulraheem-24/LeetCode/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/abdulraheem-24/LeetCode/tree/master/0724-find-pivot-index) |
+| [0746-min-cost-climbing-stairs](https://github.com/abdulraheem-24/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/abdulraheem-24/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/abdulraheem-24/LeetCode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1470-shuffle-the-array](https://github.com/abdulraheem-24/LeetCode/tree/master/1470-shuffle-the-array) |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/abdulraheem-24/LeetCode/tree/master/0198-house-robber) |
 | [0312-burst-balloons](https://github.com/abdulraheem-24/LeetCode/tree/master/0312-burst-balloons) |
 | [0509-fibonacci-number](https://github.com/abdulraheem-24/LeetCode/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/abdulraheem-24/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [1025-divisor-game](https://github.com/abdulraheem-24/LeetCode/tree/master/1025-divisor-game) |
 | [3693-climbing-stairs-ii](https://github.com/abdulraheem-24/LeetCode/tree/master/3693-climbing-stairs-ii) |
 ## Memoization

@@ -1,9 +1,15 @@
 class Solution:
     def minCostClimbingStairs(self, cost: list[int]) -> int:
-        s1 = s2 = 0
-        for i in range(len(cost)):
-            current = cost[i] + min(s1, s2)
-            s2 = s1
-            s1 = current
-        
-        return min(s1,s2)
+        memo = {}
+        def min_cost(n):
+            if n <= 1:
+                return 0
+            if n in memo:
+                return memo[n]
+            
+            minimum = min(min_cost(n-1) + cost[n-1], min_cost(n-2) + cost[n-2])
+            memo[n] = minimum
+            return minimum
+        return min_cost(len(cost))
+            
+            

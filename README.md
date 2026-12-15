@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2942-find-words-containing-character](https://github.com/abdulraheem-24/LeetCode/tree/master/2942-find-words-containing-character) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/abdulraheem-24/LeetCode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3000-maximum-area-of-longest-diagonal-rectangle](https://github.com/abdulraheem-24/LeetCode/tree/master/3000-maximum-area-of-longest-diagonal-rectangle) |
+| [3693-climbing-stairs-ii](https://github.com/abdulraheem-24/LeetCode/tree/master/3693-climbing-stairs-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0312-burst-balloons](https://github.com/abdulraheem-24/LeetCode/tree/master/0312-burst-balloons) |
 | [0509-fibonacci-number](https://github.com/abdulraheem-24/LeetCode/tree/master/0509-fibonacci-number) |
 | [1025-divisor-game](https://github.com/abdulraheem-24/LeetCode/tree/master/1025-divisor-game) |
+| [3693-climbing-stairs-ii](https://github.com/abdulraheem-24/LeetCode/tree/master/3693-climbing-stairs-ii) |
 ## Memoization
 |  |
 | ------- |

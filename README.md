@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/abdulraheem-24/LeetCode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/abdulraheem-24/LeetCode/tree/master/0009-palindrome-number) |
+| [0062-unique-paths](https://github.com/abdulraheem-24/LeetCode/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/abdulraheem-24/LeetCode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/abdulraheem-24/LeetCode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/abdulraheem-24/LeetCode/tree/master/0070-climbing-stairs) |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/abdulraheem-24/LeetCode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/abdulraheem-24/LeetCode/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/abdulraheem-24/LeetCode/tree/master/0072-edit-distance) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/abdulraheem-24/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -272,4 +274,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/abdulraheem-24/LeetCode/tree/master/0169-majority-element) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/abdulraheem-24/LeetCode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->

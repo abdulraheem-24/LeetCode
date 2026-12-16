@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0507-perfect-number](https://github.com/abdulraheem-24/LeetCode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/abdulraheem-24/LeetCode/tree/master/0509-fibonacci-number) |
 | [1025-divisor-game](https://github.com/abdulraheem-24/LeetCode/tree/master/1025-divisor-game) |
+| [1137-n-th-tribonacci-number](https://github.com/abdulraheem-24/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/abdulraheem-24/LeetCode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/abdulraheem-24/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2235-add-two-integers](https://github.com/abdulraheem-24/LeetCode/tree/master/2235-add-two-integers) |
@@ -219,12 +220,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/abdulraheem-24/LeetCode/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/abdulraheem-24/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [1025-divisor-game](https://github.com/abdulraheem-24/LeetCode/tree/master/1025-divisor-game) |
+| [1137-n-th-tribonacci-number](https://github.com/abdulraheem-24/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 | [3693-climbing-stairs-ii](https://github.com/abdulraheem-24/LeetCode/tree/master/3693-climbing-stairs-ii) |
 ## Memoization
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/abdulraheem-24/LeetCode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/abdulraheem-24/LeetCode/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/abdulraheem-24/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 ## Prefix Sum
 |  |
 | ------- |

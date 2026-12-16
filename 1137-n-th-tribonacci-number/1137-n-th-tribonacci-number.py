@@ -1,15 +1,9 @@
 class Solution:
     def tribonacci(self, n: int) -> int:
-        memo = {}
-        def trib(i):
-            if i == 1 or i == 2:
-                return 1
-            if i <= 0:
-                return 0
-            if i in memo:
-                return memo[i]
-            
-            t =  trib(i-1) + trib(i-2) + trib(i-3)
-            memo[i] = t
-            return t
-        return trib(n)
+        if n == 0 : return 0
+        prev2 = prev3 = 0
+        prev1 = 1
+        for i in range(1, n):
+            prev3, prev2, prev1 = (prev2, prev1, prev1 + prev2 + prev3)
+        
+        return prev1

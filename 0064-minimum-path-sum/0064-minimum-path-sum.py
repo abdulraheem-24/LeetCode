@@ -8,7 +8,7 @@ class Solution:
                 return float("inf")
             if (i, j) in memo:
                 return memo[(i, j)]
-            sum = grid[i][j] + min(path_sum(i-1, j), path_sum(i, j-1))
-            memo[(i, j)] = sum
-            return sum
+            min_sum = grid[i][j] + min(path_sum(i-1, j), path_sum(i, j-1))
+            memo[(i, j)] = min_sum
+            return min_sum
         return path_sum(len(grid)-1, len(grid[0])-1)

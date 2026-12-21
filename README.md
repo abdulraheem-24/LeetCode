@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/abdulraheem-24/LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/abdulraheem-24/LeetCode/tree/master/0283-move-zeroes) |
 | [0312-burst-balloons](https://github.com/abdulraheem-24/LeetCode/tree/master/0312-burst-balloons) |
+| [0322-coin-change](https://github.com/abdulraheem-24/LeetCode/tree/master/0322-coin-change) |
 | [0349-intersection-of-two-arrays](https://github.com/abdulraheem-24/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0463-island-perimeter](https://github.com/abdulraheem-24/LeetCode/tree/master/0463-island-perimeter) |
 | [0643-maximum-average-subarray-i](https://github.com/abdulraheem-24/LeetCode/tree/master/0643-maximum-average-subarray-i) |
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/abdulraheem-24/LeetCode/tree/master/0322-coin-change) |
 | [0463-island-perimeter](https://github.com/abdulraheem-24/LeetCode/tree/master/0463-island-perimeter) |
 ## Trie
 |  |
@@ -233,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/abdulraheem-24/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/abdulraheem-24/LeetCode/tree/master/0213-house-robber-ii) |
 | [0312-burst-balloons](https://github.com/abdulraheem-24/LeetCode/tree/master/0312-burst-balloons) |
+| [0322-coin-change](https://github.com/abdulraheem-24/LeetCode/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/abdulraheem-24/LeetCode/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/abdulraheem-24/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [0931-minimum-falling-path-sum](https://github.com/abdulraheem-24/LeetCode/tree/master/0931-minimum-falling-path-sum) |
@@ -293,4 +296,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/abdulraheem-24/LeetCode/tree/master/0062-unique-paths) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/abdulraheem-24/LeetCode/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/abdulraheem-24/LeetCode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->

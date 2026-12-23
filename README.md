@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/abdulraheem-24/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0463-island-perimeter](https://github.com/abdulraheem-24/LeetCode/tree/master/0463-island-perimeter) |
 | [0518-coin-change-ii](https://github.com/abdulraheem-24/LeetCode/tree/master/0518-coin-change-ii) |
+| [0575-distribute-candies](https://github.com/abdulraheem-24/LeetCode/tree/master/0575-distribute-candies) |
 | [0643-maximum-average-subarray-i](https://github.com/abdulraheem-24/LeetCode/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/abdulraheem-24/LeetCode/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/abdulraheem-24/LeetCode/tree/master/0724-find-pivot-index) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/abdulraheem-24/LeetCode/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/abdulraheem-24/LeetCode/tree/master/0290-word-pattern) |
 | [0349-intersection-of-two-arrays](https://github.com/abdulraheem-24/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [0575-distribute-candies](https://github.com/abdulraheem-24/LeetCode/tree/master/0575-distribute-candies) |
 | [0771-jewels-and-stones](https://github.com/abdulraheem-24/LeetCode/tree/master/0771-jewels-and-stones) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/abdulraheem-24/LeetCode/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2418-sort-the-people](https://github.com/abdulraheem-24/LeetCode/tree/master/2418-sort-the-people) |

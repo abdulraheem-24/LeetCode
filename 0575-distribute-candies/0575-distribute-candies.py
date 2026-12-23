@@ -1,3 +1,7 @@
 class Solution:
     def distributeCandies(self, candyType: list[int]) -> int:
-        return min(len(set(candyType)), len(candyType) // 2)
+        d = {}
+        for c in candyType:
+            if c not in d: 
+                d[c] = 1
+        return min(len(d), len(candyType) // 2)

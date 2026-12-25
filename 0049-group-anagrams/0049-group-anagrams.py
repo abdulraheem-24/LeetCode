@@ -1,13 +1,10 @@
 class Solution:
     def groupAnagrams(self, strs: list[str]) -> list[list[str]]:
         f = {}
-        for i in range(len(strs)):
-            std = "".join(sorted(strs[i]))
-            if std in f:
-                f[std].append(strs[i])
+        for s in strs:
+            sd = tuple(sorted(s))
+            if sd in f:
+                f[sd].append(s)
             else:
-                f[std] = [strs[i]]
-        ga = []
-        for g in f.values():
-            ga.append(g)
-        return ga
+                f[sd] = [s]
+        return list(f.values())

@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/abdulraheem-24/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/abdulraheem-24/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/abdulraheem-24/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0049-group-anagrams](https://github.com/abdulraheem-24/LeetCode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/abdulraheem-24/LeetCode/tree/master/0058-length-of-last-word) |
 | [0072-edit-distance](https://github.com/abdulraheem-24/LeetCode/tree/master/0072-edit-distance) |
 | [0125-valid-palindrome](https://github.com/abdulraheem-24/LeetCode/tree/master/0125-valid-palindrome) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/abdulraheem-24/LeetCode/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/abdulraheem-24/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0035-search-insert-position](https://github.com/abdulraheem-24/LeetCode/tree/master/0035-search-insert-position) |
+| [0049-group-anagrams](https://github.com/abdulraheem-24/LeetCode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/abdulraheem-24/LeetCode/tree/master/0053-maximum-subarray) |
 | [0063-unique-paths-ii](https://github.com/abdulraheem-24/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/abdulraheem-24/LeetCode/tree/master/0064-minimum-path-sum) |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/abdulraheem-24/LeetCode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/abdulraheem-24/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/abdulraheem-24/LeetCode/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/abdulraheem-24/LeetCode/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/abdulraheem-24/LeetCode/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/abdulraheem-24/LeetCode/tree/master/0217-contains-duplicate) |
@@ -177,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/abdulraheem-24/LeetCode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/abdulraheem-24/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/abdulraheem-24/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/abdulraheem-24/LeetCode/tree/master/0169-majority-element) |

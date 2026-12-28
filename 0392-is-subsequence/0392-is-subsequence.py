@@ -1,11 +1,24 @@
 class Solution:
     def isSubsequence(self, s: str, t: str) -> bool:
-        i = 0
-        j = 0
-        while i < len(s) and j < len(t):
-            if s[i] == t[j]:
-                i += 1
-                j += 1
-            else:
-                j += 1
-        return True if i == len(s) else False
+        positions = {}
+
+        for i, char in enumerate(t):
+            if char not in positions:
+                positions[char] = []
+
+            positions[char].append(i)
+
+        prev = -1
+        for c in s:
+            if c not in positions:
+                return False
+            
+            indices = positions[c]
+            idx = bisect_right(indices, prev)
+
+            if idx == len(indices):
+                return False
+
+            prev = indices[idx]
+        
+        return True

@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/abdulraheem-24/LeetCode/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/abdulraheem-24/LeetCode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/abdulraheem-24/LeetCode/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/abdulraheem-24/LeetCode/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/abdulraheem-24/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/abdulraheem-24/LeetCode/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/abdulraheem-24/LeetCode/tree/master/0066-plus-one) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/abdulraheem-24/LeetCode/tree/master/0054-spiral-matrix) |
 | [0258-add-digits](https://github.com/abdulraheem-24/LeetCode/tree/master/0258-add-digits) |
 | [0657-robot-return-to-origin](https://github.com/abdulraheem-24/LeetCode/tree/master/0657-robot-return-to-origin) |
 | [1920-build-array-from-permutation](https://github.com/abdulraheem-24/LeetCode/tree/master/1920-build-array-from-permutation) |
@@ -217,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/abdulraheem-24/LeetCode/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/abdulraheem-24/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/abdulraheem-24/LeetCode/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/abdulraheem-24/LeetCode/tree/master/0073-set-matrix-zeroes) |

@@ -5,12 +5,10 @@ class Solution:
     def firstBadVersion(self, n: int) -> int:
         l = 1
         r = n
-        bad = None
-        while l <= r:
+        while l < r:
             m = (r+l) // 2
             if isBadVersion(m):
-                r = m-1
-                bad = m
+                r = m
             else:
                 l = m+1
-        return bad
+        return l
